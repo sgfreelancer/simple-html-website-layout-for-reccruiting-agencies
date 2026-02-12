@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prime Recruiters</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1f2937;
+            color: white;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        nav {
+            float: right;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            background: #3b82f6;
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .section {
+            padding: 40px 0;
+        }
+
+        .services, .jobs {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            border-radius: 5px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        form button {
+            background: #3b82f6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        @media(max-width: 768px){
+            nav {
+                float: none;
+                text-align: center;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <h2 style="float:left;">Prime Recruiters</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Jobs</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Connecting Talent With Opportunity</h1>
+        <p>Your trusted recruitment partner.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>About Us</h2>
+        <p>We are a professional recruiting agency helping companies hire top talent and helping candidates find their dream jobs.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Permanent Hiring</h3>
+                <p>Find long-term employees for your company.</p>
+            </div>
+            <div class="card">
+                <h3>Contract Staffing</h3>
+                <p>Flexible staffing solutions for short-term needs.</p>
+            </div>
+            <div class="card">
+                <h3>Executive Search</h3>
+                <p>Hire senior-level and executive professionals.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Latest Jobs</h2>
+        <div class="jobs">
+            <div class="card">
+                <h3>Software Developer</h3>
+                <p>Location: Bangalore</p>
+            </div>
+            <div class="card">
+                <h3>HR Manager</h3>
+                <p>Location: Chennai</p>
+            </div>
+            <div class="card">
+                <h3>Marketing Executive</h3>
+                <p>Location: Mumbai</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Prime Recruiters. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
